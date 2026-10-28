@@ -1,10 +1,10 @@
-**[Luna Fiora](Home)**
+**[Luna Fiora](https://github.com/pranjallk1995/Luna_Fiora/wiki)**
 
-- [Getting Started](Getting-Started)
-- [Architecture](Architecture)
-- [MCP tools](MCP-Tools)
-- [Operations](Operations)
-- [Development](Development)
+- [Getting Started](https://github.com/pranjallk1995/Luna_Fiora/wiki/Getting-Started)
+- [Architecture](https://github.com/pranjallk1995/Luna_Fiora/wiki/Architecture)
+- [MCP tools](https://github.com/pranjallk1995/Luna_Fiora/wiki/MCP-Tools)
+- [Operations](https://github.com/pranjallk1995/Luna_Fiora/wiki/Operations)
+- [Development](https://github.com/pranjallk1995/Luna_Fiora/wiki/Development)
 
 **Luna apps**
 

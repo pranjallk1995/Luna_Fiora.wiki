@@ -6,7 +6,7 @@ Luna Fiora follows the Luna Visia, Vita, and Lumia architecture: Streamlit UI,
 FastMCP/Python service, a database in Luna Sentia's shared PostgreSQL, single sign-on through Luna Sentia, and the shared
 `luna_sentia_network` created by [Luna Sentia](https://github.com/pranjallk1995/Luna_Sentia).
 
-> **Requires Luna Sentia, running and healthy:** Luna Fiora keeps its data in Luna Sentia's PostgreSQL (`luna-sentia-db`) and joins Sentia's `luna_sentia_network`; it has no database of its own. Start [Luna Sentia](https://github.com/pranjallk1995/Luna_Sentia) first and wait until its `postgres` and `ollama` services report healthy, as described under [Start](Getting-Started#start).
+> **Requires Luna Sentia, running and healthy:** Luna Fiora keeps its data in Luna Sentia's PostgreSQL (`luna-sentia-db`) and joins Sentia's `luna_sentia_network`; it has no database of its own. Start [Luna Sentia](https://github.com/pranjallk1995/Luna_Sentia) first and wait until its `postgres` and `ollama` services report healthy, as described under [Start](https://github.com/pranjallk1995/Luna_Fiora/wiki/Getting-Started#start).
 
 ## Features
 
@@ -25,8 +25,8 @@ FastMCP/Python service, a database in Luna Sentia's shared PostgreSQL, single si
 
 ## In this wiki
 
-- [Getting Started](https://github.com/pranjallk1995/Luna_Fiora/blob/main/Getting-Started)
-- [Architecture](https://github.com/pranjallk1995/Luna_Fiora/blob/main/Architecture)
-- [MCP tools](https://github.com/pranjallk1995/Luna_Fiora/blob/main/MCP-Tools)
-- [Operations](https://github.com/pranjallk1995/Luna_Fiora/blob/main/Operations)
-- [Development](https://github.com/pranjallk1995/Luna_Fiora/blob/main/Development)
+- [Getting Started](https://github.com/pranjallk1995/Luna_Fiora/wiki/Getting-Started)
+- [Architecture](https://github.com/pranjallk1995/Luna_Fiora/wiki/Architecture)
+- [MCP tools](https://github.com/pranjallk1995/Luna_Fiora/wiki/MCP-Tools)
+- [Operations](https://github.com/pranjallk1995/Luna_Fiora/wiki/Operations)
+- [Development](https://github.com/pranjallk1995/Luna_Fiora/wiki/Development)
