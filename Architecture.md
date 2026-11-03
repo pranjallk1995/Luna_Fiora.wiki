@@ -4,7 +4,7 @@
 
 ![Luna ecosystem architecture](https://github.com/pranjallk1995/Luna_Fiora/raw/main/docs/luna-ecosystem.svg)
 
-Every Luna app is a Streamlit UI plus a FastMCP service on Luna Sentia's
+Every Luna app is a React UI plus a FastMCP service on Luna Sentia's
 `luna_sentia_network`: its data lives in Sentia's PostgreSQL, people sign in
 through Sentia's `auth`, and model calls go to Sentia's Ollama. Orange lines are
 Visia image URLs that other apps use: food images for Vita, room images for
@@ -15,7 +15,7 @@ running and opens each one with the shared sign-in. The purple line is the mood 
 beats of the track Vibia plays, which Lumia's lights follow.
 
 ```text
-Streamlit UI or MCP client
+React UI (through its gateway) or MCP client
         -> Luna Fiora MCP/API
         -> PostgreSQL
         -> Gmail API (read-only)

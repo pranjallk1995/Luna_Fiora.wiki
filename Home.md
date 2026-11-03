@@ -2,7 +2,7 @@
 
 > **Work in progress:** Luna Fiora is a private, local-first and desktop-first personal finance tracker.
 
-Luna Fiora follows the Luna Visia, Vita, and Lumia architecture: Streamlit UI,
+Luna Fiora follows the Luna Visia, Vita, and Lumia architecture: React UI,
 FastMCP/Python service, a database in Luna Sentia's shared PostgreSQL, single sign-on through Luna Sentia, and the shared
 `luna_sentia_network` created by [Luna Sentia](https://github.com/pranjallk1995/Luna_Sentia).
 
@@ -22,6 +22,15 @@ FastMCP/Python service, a database in Luna Sentia's shared PostgreSQL, single si
   skip; otherwise parse, ask the model only if parsing fails, then import or
   record for review.
 - MCP tools for transactions, EMIs, SIPs, goals, reminders, analytics, and Gmail sync.
+
+## UI
+
+The UI is a React and TypeScript app built with Vite, served by a small Starlette
+gateway in `ui/gateway.py`. The gateway checks the shared Luna session and
+`LUNAFIORA_ALLOWED_EMAILS` on every data request, and forwards only the backend
+routes the UI uses, adding the private API token, which never reaches the browser.
+Gateway tests run with `python -m unittest discover -s tests` in `ui/`, and browser
+tests with `npm test` in `ui/web/`.
 
 ## In this wiki
 
