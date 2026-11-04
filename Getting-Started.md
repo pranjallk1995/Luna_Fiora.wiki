@@ -31,7 +31,7 @@ Sentia opens every Luna app, and **Sign out** in any app signs out of all of the
 The UI needs no Google client of its own. Set `LUNA_SSO_URL` to
 Sentia's public sign-on address (`SENTIA_AUTH_PUBLIC_URL` in Sentia's `.env`),
 `LUNA_SSO_INTERNAL_URL` to `http://luna-sentia-auth:8000`, and
-`LUNAFIORA_ALLOWED_EMAILS` to the accounts allowed into Fiora; see
+`LUNAFIORA_ALLOWED_EMAILS` to `*` for everyone with a Luna account, or to a comma-separated list; see
 [Single sign-on](https://github.com/pranjallk1995/Luna_Sentia#single-sign-on).
 
 For Gmail import, enable the Gmail API in Google Cloud and add a separate backend callback:
@@ -49,4 +49,4 @@ docker compose up --build
 
 - UI: <http://127.0.0.1:18504>
 - Health: <http://127.0.0.1:18003/health>
-- MCP: <http://127.0.0.1:18003/mcp>
+- MCP: <http://127.0.0.1:18003/mcp> (clients sign in; see Connecting an MCP client)
