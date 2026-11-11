@@ -23,8 +23,15 @@ Fiora reaches Ollama at `http://luna-sentia-ollama:11434` (override with
 `OLLAMA_URL`). `OLLAMA_MODEL` must be one of the models in Sentia's
 `SENTIA_MODELS`.
 
-Create a private `.env` from `.env.example`. Generate a Fernet key for
-`FIORA_TOKEN_ENCRYPTION_KEY`; it encrypts Gmail refresh tokens at rest.
+> **On one machine, no `.env` is needed.** Every password and token has a localhost default
+> (`lunafiora-dev`, `lunafiora-dev-token-for-localhost-only`), and with no allowlist only Sentia's
+> owner may sign in. Clone this repository beside `Luna_Sentia` and run `./Luna_Sentia/luna.sh start`.
+> Set your own values, as below, before reaching Fiora through a tunnel: `luna.sh` refuses a
+> public address that still uses a default.
+
+For a tunnel, create a private `.env` from `.env.example`. Gmail and Drive refresh tokens are
+encrypted at rest with a key derived from `LUNAFIORA_API_TOKEN`, so changing the token later
+means connecting Gmail and Drive again.
 
 Fiora signs people in through Luna Sentia's single sign-on: one Google sign-in at
 Sentia opens every Luna app, and **Sign out** in any app signs out of all of them.
@@ -37,7 +44,7 @@ Sentia's public sign-on address (`SENTIA_AUTH_PUBLIC_URL` in Sentia's `.env`),
 For Gmail import, enable the Gmail API in Google Cloud and add a separate backend callback:
 
 - Hosted: `https://fiora-mcp.lunaapps.fyi/api/gmail/callback`
-- Local: `http://localhost:18003/api/gmail/callback`
+- Local: `http://localhost:18000/api/gmail/callback`
 
 Set the selected URL as `GMAIL_REDIRECT_URI`. Fiora requests only
 `https://www.googleapis.com/auth/gmail.readonly`. OAuth credentials and tokens
@@ -47,6 +54,6 @@ remain private and must never be committed.
 docker compose up --build
 ```
 
-- UI: <http://127.0.0.1:18504>
-- Health: <http://127.0.0.1:18003/health>
-- MCP: <http://127.0.0.1:18003/mcp> (clients sign in; see Connecting an MCP client)
+- UI: <http://127.0.0.1:18500>
+- Health: <http://127.0.0.1:18000/health>
+- MCP: <http://127.0.0.1:18000/mcp> (clients sign in; see Connecting an MCP client)
