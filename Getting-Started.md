@@ -14,7 +14,7 @@ Fiora. Once both are up, it deletes the images their new ones replaced. Open
 <http://localhost:18500> and sign in as Sentia's owner with one click. To run your
 local code instead, use `./Luna_Sentia/luna.sh start --build fiora`. Before giving Fiora a
 public address, set your own secrets as described in [Start](https://github.com/pranjallk1995/Luna_Fiora/wiki/Getting-Started#start). Every option of
-`luna.sh` is in [Start everything](https://github.com/pranjallk1995/Luna_Sentia#start-everything).
+`luna.sh` is in [Start everything](https://github.com/pranjallk1995/Luna_Sentia/wiki/Getting-Started#start-everything).
 
 <p align="center">
   <a href="https://github.com/pranjallk1995/Luna_Sentia/blob/main/assets/luna-sh-demo.mp4"><img src="https://raw.githubusercontent.com/pranjallk1995/Luna_Sentia/main/assets/luna-sh-demo.webp" alt="A terminal running luna.sh: starting Sentia and every app, showing one app's containers, stopping and starting Lumia alone, listing every app's containers, then watching Lumia while a saved file syncs and restarts its UI" width="900"></a>
@@ -46,11 +46,11 @@ docker compose run --rm postgres-init   # creates the lunafiora role and databas
 docker compose ps                       # postgres and ollama must show (healthy)
 ```
 
-See [Is Sentia healthy?](https://github.com/pranjallk1995/Luna_Sentia#is-sentia-healthy) if they do not.
+See [Is Sentia healthy?](https://github.com/pranjallk1995/Luna_Sentia/wiki/Getting-Started#is-sentia-healthy) if they do not.
 
 To start Sentia and every Luna app together, with or without Compose Watch, use
 `../luna.sh start [--watch]`; see the
-[Sentia README](https://github.com/pranjallk1995/Luna_Sentia#start-everything).
+[Sentia README](https://github.com/pranjallk1995/Luna_Sentia/wiki/Getting-Started#start-everything).
 
 Fiora reaches Ollama at `http://luna-sentia-ollama:11434` (override with
 `OLLAMA_URL`). `OLLAMA_MODEL` must be one of the models in Sentia's
@@ -66,7 +66,7 @@ The UI needs no Google client of its own. Set `LUNA_SSO_URL` to
 Sentia's public sign-on address (`SENTIA_AUTH_PUBLIC_URL` in Sentia's `.env`),
 `LUNA_SSO_INTERNAL_URL` to `http://luna-sentia-auth:8000`, and
 `LUNAFIORA_ALLOWED_EMAILS` to `*` for everyone with a Luna account, to a comma-separated list, or blank (the default) for Sentia's owner only; see
-[Single sign-on](https://github.com/pranjallk1995/Luna_Sentia#single-sign-on).
+[Single sign-on](https://github.com/pranjallk1995/Luna_Sentia/wiki/Architecture#single-sign-on).
 - Hosted: `https://fiora-mcp.lunaapps.fyi/api/gmail/callback`
 - Local: `http://localhost:18000/api/gmail/callback`
 - UI: <http://127.0.0.1:18500>
