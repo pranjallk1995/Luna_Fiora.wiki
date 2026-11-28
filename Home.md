@@ -16,6 +16,7 @@ FastMCP/Python service, a database in Luna Sentia's shared PostgreSQL, single si
 - EMI and SIP tracking, reminders, and financial goals.
 - Required monthly-saving estimates for goals.
 - Read-only Gmail OAuth with periodic filtered transaction searches.
+- Read-only Google Drive import of statements from a folder, as transactions.
 - Deterministic bank-message parsing first; ambiguous messages use the local
   `huihui_ai/qwen3-vl-abliterated:8b-instruct` Ollama model served by Luna Sentia. Each message runs through a
   LangGraph graph (`mcp/app/services/import_graph.py`): already imported →

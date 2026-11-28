@@ -12,3 +12,4 @@ Changes under `ui/web/src` rebuild the UI image, because the browser app is buil
 into it; for hot reload, run `npm run dev` in `ui/web`. Changes to either service's
 requirements or Dockerfile rebuild that service. Generated Python caches are
 excluded from sync.
+

@@ -41,7 +41,7 @@ play music, dim the lights or find a photo from the chat.
 React UI (through its gateway) or MCP client
         -> Luna Fiora MCP/API
         -> PostgreSQL
-        -> Gmail API (read-only)
+        -> Gmail and Google Drive APIs (read-only)
         -> Luna Sentia Ollama only when deterministic parsing is inconclusive
 ```
 
@@ -54,7 +54,6 @@ messages are not treated as transactions automatically. The local Ollama prompt
 is instructed to ignore email instructions and return structured transaction
 data only. Imported Gmail excerpts are limited to 500 characters for review and
 deduplication; full email bodies are not stored.
-
 ## Models
 
 | Part | Model | Where it runs | Before changing it |
@@ -72,7 +71,7 @@ Each person signs in with Google and has their own space in Luna Fiora: the sche
 
 Add `https://<your fiora MCP host>/mcp` to your client, such as Claude or ChatGPT, as a custom connector using OAuth. The client signs you in with Google and shows an approval page; check the return address, then allow it. Its tools then act only on your data. A request without a valid token gets 401.
 
-Each person connects their own Gmail, and imports go to their own data. Gmail's read-only access needs Google's approval: while the Google client's consent screen is in Testing, add each person as a test user. Deleting someone removes their stored Gmail token here; they revoke the access itself in their Google account.
+Each person connects their own Gmail and Google Drive, and imports go to their own data. Gmail's read-only access needs Google's approval: while the Google client's consent screen is in Testing, add each person as a test user. Deleting someone removes their stored Gmail and Drive tokens here; they revoke the access itself in their Google account.
 
 In the code, `mcp/app/core/tenancy.py` holds who the current request or job acts for, `mcp/app/data/tenants.py` creates and removes each person's schema, and `mcp/app/transport/luna_mcp.py` checks connector tokens and the private token on `/api/` routes. Code that does not say who it acts for raises `NoUserError` rather than reading anyone's data.
 
@@ -182,3 +181,4 @@ erDiagram
     transactions ||--o{ gmail_imports : "transaction_id"
     drive_import_jobs ||--o{ drive_import_files : "job_id"
 ```
+
